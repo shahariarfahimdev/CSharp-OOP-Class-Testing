@@ -1,78 +1,52 @@
-\# C# OOP Class Testing
-
-
+# C# OOP Class Testing
 
 A collection of five C# console applications demonstrating
 
 object-oriented programming and software design principles.
 
+## Applications
 
+- EmployeeClassTest
+- EmployeeUserAccountClassTest
 
-\## Applications
+- CustomerClassTest
+- CustomerUserAccountClassTest
 
+- CreditCardClassTest
 
+## Concepts Demonstrated
 
-\- EmployeeClassTest
+- Object-Oriented Programming (OOP)
+- Encapsulation
 
-\- EmployeeUserAccountClassTest
+- Constructors and Destructors
+- Static and Instance Properties
 
-\- CustomerClassTest
+- Factory Methods
+- GUID Generation
 
-\- CustomerUserAccountClassTest
+- Authentication
+- Data Access Layer
 
-\- CreditCardClassTest
+- Stub Methods
+- Functional Testing
 
+## Technologies
 
+- C#
+- .NET 10.0
 
-\## Concepts Demonstrated
+- Visual Studio 2026
 
+## Run locally
 
+Open the solution for the application you want to try in Visual Studio, then run its console project. The repository groups each application in its own folder.
 
-\- Object-Oriented Programming (OOP)
-
-\- Encapsulation
-
-\- Constructors and Destructors
-
-\- Static and Instance Properties
-
-\- Factory Methods
-
-\- GUID Generation
-
-\- Authentication
-
-\- Data Access Layer
-
-\- Stub Methods
-
-\- Functional Testing
-
-
-
-\## Technologies
-
-
-
-\- C#
-
-\- .NET 10.0
-
-\- Visual Studio 2026
-
-
-
-\## Project Status
-
-
+## Project Status
 
 All five applications successfully compiled and executed.
 
-
-
-\## Author
-
-
+## Author
 
 Shahariar Fahim
 
