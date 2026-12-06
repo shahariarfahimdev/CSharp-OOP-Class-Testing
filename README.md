@@ -50,3 +50,8 @@ All five applications successfully compiled and executed.
 
 Shahariar Fahim
 
+## Portfolio navigation
+
+**Applied development · Project 11 of 27.** C# class design and object-oriented programming exercises.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
